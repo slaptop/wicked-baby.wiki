@@ -16,3 +16,15 @@ You have 6 different types of rooms :
 
 Each of which contains various objects in relation with their theme
 in order to transform a basic(gray) room into one of these you have to click the corresponding color in the bottom menu and then click on the room you wish to convert(the highlighting is not in place for the moment so nothing indicates that you did the right action)
+
+First room you need would be the arrival room, that's where youre slaves are coming and also a mistress comes with it
+Once you have that room you can purchase any of the other rooms.
+
+To improve your rooms you can click on any room and see the available furnitures, you can also see the slave and doms population in that room.
+
+In this menu you can also manipulate a slave by clicking on him you can get him to another room by clicking one of the rooms, change his outfit(if you have previously bought the necessary clothes which i explain later) or choose the skills you want to train him.
+
+To train a slave you need to have a mistress in the same room and to select the skills you wish the slave gains.
+Skills are very important in this game. For every 10 points in a skill your slave gives you an extra 5$ each month.
+Mistresses costs 10$ each month.
+
