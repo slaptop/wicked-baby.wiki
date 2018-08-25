@@ -31,3 +31,5 @@ Mistresses costs 10$ each month.
     In the room menu you can also buy different furnitures, Some having the ability to contain clothes like the diaper drawer in the nursery. Simply buy it by clicking on it than when you click on it again it will show you the clothes you can add to your drawer in exchange of some more money.
 
     There is another way to get money in this game bu using the bank acount which gives you 5% of the money you put on at the end of every month. To add money(per 1000) click on the + sign surrounded with a green background in the top right corner.
+
+That's all about what there is to know for this game at the moment.
