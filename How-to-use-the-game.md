@@ -1,6 +1,6 @@
 If you're curageous enough you can give it a try
 
-    Once you downloaded the archive just click on the index.html file this launches a new web browser window in which the game plays.
+Once you downloaded the archive just click on the index.html file this launches a new web browser window in which the game plays.
 
     The button to enable construction mode is the white square in the right bottom corner of the screen 
 once clicked(turned yellow) you can click anywhere on the brown squares in order to build a room(more than 2*2 squares) a road (x*2 squares)
